@@ -1,5 +1,8 @@
 node_modules/
 dist/
+build/
+*.blend1
+__pycache__/
 *.log
 *.tsbuildinfo
 .DS_Store

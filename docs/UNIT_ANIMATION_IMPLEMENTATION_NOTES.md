@@ -20,6 +20,19 @@ The prior Blender / reconstruction / rigging / skinned-GLB route is no longer th
 
 ## Existing GLB runtime work
 
+### Optional Vanguard Blender experiment — 2026-11-27
+
+The explicitly requested September Blender work is preserved under `tools/blender/`
+as a development-only experiment, reconciled with current main. It provides a
+headless Blender 5.2.2 mesh/skin/material/animation/export pipeline, checksum-verified
+canonical references, a GLB contract validator and a PlayCanvas review page.
+The candidate at `media/unit-production/vanguard/skinned-candidate.glb` contains
+3,482 triangles, 20 joints, two primitives and five in-place clips (519,584 bytes).
+It is outside `public/`; the production manifest, fallback GLB and accepted WebP
+unit presentation remain unchanged. It is not approved final art or a renewed
+standard-unit production gate. See `tools/blender/README.md` for reproduction and
+the limitations of historical preview evidence.
+
 The following work remains valid as compatibility/fallback infrastructure:
 
 - `unit-animation-profile.ts` defines presentation-only `IDLE / MOVE / ATTACK / CAST / HIT / DEATH` states and canonical clip names.
